@@ -5,15 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="WARZONE — мобильная тактическая игра для Android и iOS. Вымышленное противостояние, командная игра и контроль стратегических зон."
+      content="WARZONE — брутальный фанатский лендинг мобильного шутера 5×5. Вымышленная кампания Россия vs Украина, мемы и пингометр."
     />
-    <meta name="theme-color" content="#0b0d0c" />
-    <title>WARZONE — мобильная тактическая игра</title>
+    <meta name="theme-color" content="#080b10" />
+    <meta name="color-scheme" content="dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="WARZONE — Россия vs Украина" />
+    <meta
+      property="og:description"
+      content="Вымышленная мобильная кампания, брутальная стилистика и приколы только про геймплей."
+    />
+    <title>WARZONE — Россия vs Украина</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Russo+One&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;600;700;800;900&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -28,8 +35,8 @@
       <symbol id="icon-android" viewBox="0 0 24 24">
         <path d="M7 10h10v6a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-6Z" fill="currentColor" />
         <path d="m9 6-2-3m8 3 2-3M7 12H4v5h3m10-5h3v5h-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-        <circle cx="10" cy="8" r=".8" fill="#0b0d0c" />
-        <circle cx="14" cy="8" r=".8" fill="#0b0d0c" />
+        <circle cx="10" cy="8" r=".8" fill="#080b10" />
+        <circle cx="14" cy="8" r=".8" fill="#080b10" />
       </symbol>
       <symbol id="icon-apple" viewBox="0 0 24 24">
         <path
@@ -66,16 +73,42 @@
       <symbol id="icon-close" viewBox="0 0 24 24">
         <path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
       </symbol>
+      <symbol id="icon-dice" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.8" />
+        <circle cx="8" cy="8" r="1.4" fill="currentColor" />
+        <circle cx="16" cy="8" r="1.4" fill="currentColor" />
+        <circle cx="12" cy="12" r="1.4" fill="currentColor" />
+        <circle cx="8" cy="16" r="1.4" fill="currentColor" />
+        <circle cx="16" cy="16" r="1.4" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-wifi" viewBox="0 0 24 24">
+        <path d="M3 9a14 14 0 0 1 18 0M6 13a9 9 0 0 1 12 0M9 17a4 4 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        <circle cx="12" cy="20" r="1.5" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-gamepad" viewBox="0 0 24 24">
+        <path d="M8 7h8a5 5 0 0 1 4.8 6.4l-1.2 4a2.5 2.5 0 0 1-4.2 1L14 16h-4l-1.4 2.4a2.5 2.5 0 0 1-4.2-1l-1.2-4A5 5 0 0 1 8 7Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+        <path d="M7 10v4m-2-2h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        <circle cx="16" cy="11" r="1" fill="currentColor" />
+        <circle cx="18" cy="13" r="1" fill="currentColor" />
+      </symbol>
+      <symbol id="icon-tank" viewBox="0 0 64 40">
+        <rect x="4" y="26" width="56" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="2.5" />
+        <circle cx="13" cy="31" r="2.5" fill="currentColor" />
+        <circle cx="25" cy="31" r="2.5" fill="currentColor" />
+        <circle cx="37" cy="31" r="2.5" fill="currentColor" />
+        <circle cx="49" cy="31" r="2.5" fill="currentColor" />
+        <path d="M12 26v-7h32l8 7M24 19v-7h16v7M40 12h20v5H40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+      </symbol>
     </svg>
 
     <a class="skip-link" href="#main">Перейти к содержимому</a>
 
-    <header class="site-header" data-header>
+    <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#top" aria-label="WARZONE — на главную">
           <svg class="brand-mark" aria-hidden="true"><use href="#icon-logo"></use></svg>
           <span class="brand-name">WARZONE</span>
-          <span class="brand-tag">MOBILE OPS</span>
+          <span class="brand-tag">MEME OPS // 5×5</span>
         </a>
 
         <button class="menu-toggle icon-button" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
@@ -84,53 +117,55 @@
         </button>
 
         <nav class="site-nav" id="site-nav" aria-label="Основная навигация" data-nav>
-          <a href="#game">Игра</a>
-          <a href="#features">Возможности</a>
+          <a href="#front">Фронт</a>
+          <a href="#tanks">Танки</a>
+          <a href="#funny">Приколы</a>
+          <a href="#features">Фичи</a>
           <a href="#download">Скачать</a>
-          <a class="nav-cta" href="#download">
-            Предзагрузка
-            <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
-          </a>
+          <button class="meme-toggle" type="button" aria-pressed="false" data-meme-toggle>ПРИКОЛ: ВЫКЛ</button>
         </nav>
       </div>
     </header>
 
     <main id="main">
       <section class="hero" id="top">
-        <div class="hero-grid container">
+        <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow"><span class="status-dot"></span> Мобильная тактическая игра · 5×5</p>
+            <p class="eyebrow"><span class="status-dot"></span> FAN-MADE MOBILE OPS · ANDROID / iOS</p>
             <h1 class="hero-title"><span>WAR</span><span class="outline">ZONE</span></h1>
-            <p class="hero-lead">Захватывай зоны. Управление отрядом. Побеждай.</p>
+            <div class="versus" aria-label="Россия против Украины">
+              <span>РОССИЯ</span>
+              <b>VS</b>
+              <span>УКРАИНА</span>
+            </div>
+            <p class="hero-lead">Вымышленная кампания. Реальный пинг.</p>
             <p class="hero-description">
-              Динамичный мобильный шутер о вымышленном противостоянии России и Украины.
-              Выбирай класс, координируй команду и контролируй поле боя.
+              Брутальный мобильный шутер 5×5 с мемным уклоном. Выбирай фракцию, собирай отряд
+              и не забывай про пинг — без него даже лучшая тактика превращается в АФК.
             </p>
-            <div class="store-actions" aria-label="Скачать игру">
-              <button class="store-button" type="button" data-store="Google Play">
-                <svg class="store-icon" aria-hidden="true"><use href="#icon-android"></use></svg>
-                <span><small>Скачать в</small><strong>Google Play</strong></span>
-              </button>
-              <button class="store-button" type="button" data-store="App Store">
-                <svg class="store-icon" aria-hidden="true"><use href="#icon-apple"></use></svg>
-                <span><small>Загрузить в</small><strong>App Store</strong></span>
-              </button>
+            <div class="hero-actions">
+              <a class="button button-accent" href="#funny">
+                СДЕЛАТЬ МНЕ ПРИКОЛ
+                <svg class="icon" aria-hidden="true"><use href="#icon-dice"></use></svg>
+              </a>
+              <a class="button button-ghost" href="#download">СКАЧАТЬ</a>
             </div>
             <dl class="hero-stats" aria-label="Ключевые характеристики">
               <div><dt>5×5</dt><dd>командный бой</dd></div>
-              <div><dt>03</dt><dd>боевых класса</dd></div>
-              <div><dt>60</dt><dd>FPS на мобильном</dd></div>
+              <div><dt>12</dt><dd>карт</dd></div>
+              <div><dt>60</dt><dd>FPS</dd></div>
+              <div><dt>999</dt><dd>максимальный пинг</dd></div>
             </dl>
           </div>
 
-          <div class="hero-visual" aria-label="Тактическая карта с зонами контроля">
+          <div class="hero-visual">
             <div class="map-toolbar">
-              <span>TACTICAL MAP / 07</span>
+              <span>TACTICAL MAP / RF vs UA</span>
               <span class="map-live"><span class="status-dot"></span> LIVE</span>
             </div>
             <svg class="tactical-map" viewBox="0 0 640 720" role="img" aria-labelledby="map-title map-desc">
               <title id="map-title">Тактическая карта WARZONE</title>
-              <desc id="map-desc">Схематичная карта с маршрутами, зонами контроля и маркерами отрядов.</desc>
+              <desc id="map-desc">Схема вымышленной кампании с фракциями Россия и Украина, зонами контроля и мемными маркерами.</desc>
               <defs>
                 <pattern id="smallGrid" width="32" height="32" patternUnits="userSpaceOnUse">
                   <path d="M32 0H0v32" fill="none" stroke="currentColor" stroke-width=".6" opacity=".16" />
@@ -149,95 +184,179 @@
                 <path d="M-40 560c140-150 230 40 370-80s250-80 330 20" />
                 <path d="M-60 600c140-150 230 40 370-80s250-80 330 20" />
               </g>
-              <g class="map-routes" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="8 10">
+              <g class="map-routes" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="10 12">
                 <path d="M110 570 220 450 320 480 420 330 530 220" />
                 <path d="M100 160 210 250 320 220 450 350 540 540" />
               </g>
               <g class="capture-zone" transform="translate(320 360)">
-                <circle r="92" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 8" />
-                <circle r="66" fill="none" stroke="currentColor" stroke-width="1.5" />
-                <path d="M-110 0h220M0-110v220" fill="none" stroke="currentColor" stroke-width="1" opacity=".5" />
-                <text text-anchor="middle" y="-104">ЗОНА A</text>
+                <circle r="96" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 9" />
+                <circle r="68" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M-116 0h232M0-116v232" fill="none" stroke="currentColor" stroke-width="1" opacity=".5" />
+                <text text-anchor="middle" y="-108">ЗОНА A</text>
               </g>
-              <g class="map-marker marker-one" transform="translate(210 250)">
-                <path d="M0-28 24-14v28L0 28-24 14v-28L0-28Z" fill="currentColor" />
-                <text text-anchor="middle" y="5">A</text>
+              <g class="map-marker marker-russia" transform="translate(190 230)">
+                <path d="M0-34 29-17v34L0 34-29 17v-34L0-34Z" fill="currentColor" />
+                <text text-anchor="middle" y="6">РФ</text>
               </g>
-              <g class="map-marker marker-two" transform="translate(450 350)">
-                <path d="M0-28 24-14v28L0 28-24 14v-28L0-28Z" fill="currentColor" />
-                <text text-anchor="middle" y="5">B</text>
+              <g class="map-marker marker-ukraine" transform="translate(460 350)">
+                <path d="M0-34 29-17v34L0 34-29 17v-34L0-34Z" fill="currentColor" />
+                <text text-anchor="middle" y="6">UA</text>
+              </g>
+              <g class="map-tank tank-russia" transform="translate(70 500)">
+                <use href="#icon-tank" width="110" height="68" />
+              </g>
+              <g class="map-tank tank-ukraine" transform="translate(450 500)">
+                <use href="#icon-tank" width="110" height="68" />
+              </g>
+              <g class="map-vs" transform="translate(320 360)">
+                <circle r="42" fill="currentColor" />
+                <text text-anchor="middle" y="10">VS</text>
               </g>
               <g class="map-crosshair" transform="translate(530 220)" fill="none" stroke="currentColor" stroke-width="2">
                 <circle r="24" />
                 <path d="M0-36v20M0 16v20M-36 0h20M16 0h20" />
               </g>
               <g class="map-coordinates" fill="currentColor">
-                <text x="24" y="40">54.32° N</text>
-                <text x="24" y="60">37.62° E</text>
-                <text x="500" y="680">SECTOR 07</text>
+                <text x="24" y="40">SECTOR / RF</text>
+                <text x="24" y="60">PING / 999 MS</text>
+                <text x="470" y="680">SECTOR / UA</text>
               </g>
             </svg>
             <div class="map-footer">
               <span><svg class="icon" aria-hidden="true"><use href="#icon-crosshair"></use></svg> Цель: зона A</span>
-              <span>ОТРЯД A / ОТРЯД B</span>
+              <span>РФ / UA</span>
             </div>
+            <span class="sticker sticker-one">БЕЗ СЛОПА</span>
+            <span class="sticker sticker-two">ПИНГ 999</span>
           </div>
         </div>
-        <a class="scroll-cue" href="#game"><span>Листай вниз</span><span class="scroll-line"></span></a>
+        <a class="scroll-cue" href="#front"><span>Листай вниз</span><span class="scroll-line"></span></a>
       </section>
 
       <div class="ticker" aria-hidden="true">
         <div class="ticker-track">
-          <span>ТАКТИКА</span><i>✦</i><span>КООРДИНАЦИЯ</span><i>✦</i><span>СКОРОСТЬ</span><i>✦</i><span>ТОЧНОСТЬ</span><i>✦</i>
-          <span>ТАКТИКА</span><i>✦</i><span>КООРДИНАЦИЯ</span><i>✦</i><span>СКОРОСТЬ</span><i>✦</i><span>ТОЧНОСТЬ</span><i>✦</i>
+          <span>ПИНГ 999</span><i>✦</i><span>ТАКТИКА: БЕГАТЬ</span><i>✦</i><span>5×5</span><i>✦</i><span>БЕЗ СЛОПА</span><i>✦</i>
+          <span>ПИНГ 999</span><i>✦</i><span>ТАКТИКА: БЕГАТЬ</span><i>✦</i><span>5×5</span><i>✦</i><span>БЕЗ СЛОПА</span><i>✦</i>
         </div>
       </div>
 
-      <section class="section game-section" id="game">
+      <section class="section front-section" id="front">
         <div class="container">
-          <div class="section-heading">
-            <p class="section-label">01 / ИГРА</p>
-            <h2>НЕ ПРОСТО СТРЕЛЯЙ.<br /><span>МЫСЛИ НА ШАГ ВПЕРЕД.</span></h2>
-          </div>
-          <div class="game-intro">
-            <p class="lead">WARZONE — это командная мобильная игра, где скорость важна, но решение важнее.</p>
-            <div class="game-intro-copy">
-              <p>
-                Кампания построена вокруг вымышленной войны между Россией и Украиной.
-                Никаких реальных людей и политических лозунгов — только тактика, характеры и борьба за контроль над территориями.
-              </p>
-              <p>Собирай отряд, осваивай локации и адаптируйся к стилю противника в каждом матче.</p>
+          <div class="section-heading split-heading">
+            <div>
+              <p class="section-label">01 / ФРОНТ</p>
+              <h2>ДВЕ СТОРОНЫ.<br /><span>ОДИН ПИНГ.</span></h2>
             </div>
+            <p class="section-aside">
+              Вымышленная кампания о противостоянии России и Украины в игровой вселенной.
+              Никаких реальных людей, политических лозунгов и насмешек над жертвами — только фракции, роли и геймплей.
+            </p>
           </div>
 
-          <div class="feature-list">
-            <article class="feature-row">
-              <span class="feature-number">01</span>
-              <svg class="feature-icon" aria-hidden="true"><use href="#icon-map"></use></svg>
-              <div>
-                <h3>Захватывай стратегические зоны</h3>
-                <p>Контролируй точки на карте, блокируй маршруты противника и меняй ход матча.</p>
+          <div class="faction-grid">
+            <article class="faction-card faction-russia">
+              <div class="faction-top"><span>СЕВЕРНЫЙ ФРОНТ</span><span class="faction-code">RF-01</span></div>
+              <h3>РОССИЯ</h3>
+              <p>Оборона, контроль зон и холодный расчёт. Классика тактического шутера.</p>
+              <ul class="loadout-list" aria-label="Доступные роли">
+                <li>ШТУРМ</li>
+                <li>ПОДДЕРЖКА</li>
+                <li>РАЗВЕДКА</li>
+              </ul>
+              <div class="faction-footer">
+                <span>СТИЛЬ: КЛАССИКА</span>
+                <svg class="icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
               </div>
-              <span class="feature-code">CTRL / ZONE</span>
             </article>
-            <article class="feature-row">
-              <span class="feature-number">02</span>
-              <svg class="feature-icon" aria-hidden="true"><use href="#icon-users"></use></svg>
-              <div>
-                <h3>Собирай боевой отряд</h3>
-                <p>Комбинируй роли и координируй действия с командой в реальном времени.</p>
+
+            <div class="vs-badge" aria-hidden="true">VS</div>
+
+            <article class="faction-card faction-ukraine">
+              <div class="faction-top"><span>ЮЖНЫЙ ФРОНТ</span><span class="faction-code">UA-02</span></div>
+              <h3>УКРАИНА</h3>
+              <p>Манёвр, разведка и скоростной прессинг. Для тех, кто любит двигаться.</p>
+              <ul class="loadout-list" aria-label="Доступные роли">
+                <li>ШТУРМ</li>
+                <li>РАЗВЕДКА</li>
+                <li>ПОДДЕРЖКА</li>
+              </ul>
+              <div class="faction-footer">
+                <span>СТИЛЬ: МАНЁВР</span>
+                <svg class="icon" aria-hidden="true"><use href="#icon-bolt"></use></svg>
               </div>
-              <span class="feature-code">SQUAD / 5×5</span>
             </article>
-            <article class="feature-row">
-              <span class="feature-number">03</span>
-              <svg class="feature-icon" aria-hidden="true"><use href="#icon-shield"></use></svg>
-              <div>
-                <h3>Выбирай своё снаряжение</h3>
-                <p>Адаптируй нагрузку под карту, режим и стиль игры — от обороны до прорыва.</p>
-              </div>
-              <span class="feature-code">LOADOUT / PRO</span>
+          </div>
+          <p class="disclaimer">Фракции и кампания вымышлены. Сайт — фанатский концепт, не официальная игра.</p>
+        </div>
+      </section>
+
+      <section class="section tank-section" id="tanks">
+        <div class="container">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="section-label">02 / БРОНЕТЕХНИКА</p>
+              <h2>ТАНКИ.<br /><span>ТОЛЬКО В ИГРЕ.</span></h2>
+            </div>
+            <p class="section-aside">Вымышленные боевые машины для фанатской кампании. Никаких реальных образцов, инструкций или военных советов.</p>
+          </div>
+
+          <div class="tank-grid">
+            <article class="tank-card tank-card-russia">
+              <div class="card-topline"><span>RF-70 // ГРАНИТ</span><svg class="icon" aria-hidden="true"><use href="#icon-tank"></use></svg></div>
+              <svg class="tank-illustration" aria-hidden="true"><use href="#icon-tank"></use></svg>
+              <h3>ГРАНИТ</h3>
+              <p>Вымышленный тяжёлый танк для обороны и контроля зон.</p>
+              <ul class="tank-stats" aria-label="Игровые характеристики">
+                <li>БРОНЯ 80</li>
+                <li>СКОРОСТЬ 40</li>
+              </ul>
             </article>
+
+            <article class="tank-card tank-card-ukraine">
+              <div class="card-topline"><span>UA-70 // СКИФ</span><svg class="icon" aria-hidden="true"><use href="#icon-tank"></use></svg></div>
+              <svg class="tank-illustration" aria-hidden="true"><use href="#icon-tank"></use></svg>
+              <h3>СКИФ</h3>
+              <p>Вымышленный манёвренный танк для разведки и скоростного прессинга.</p>
+              <ul class="tank-stats" aria-label="Игровые характеристики">
+                <li>БРОНЯ 60</li>
+                <li>СКОРОСТЬ 70</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section funny-section" id="funny">
+        <div class="container">
+          <div class="section-heading">
+            <p class="section-label">03 / ПРИКОЛУХИ</p>
+            <h2>ЮМОР ТОЛЬКО<br /><span>ПРО ГЕЙМПЛЕЙ</span></h2>
+          </div>
+
+          <div class="funny-grid">
+            <article class="quote-machine">
+              <div class="card-topline"><span>ГЕНЕРАТОР БОЕВЫХ ФРАЗ</span><svg class="icon" aria-hidden="true"><use href="#icon-dice"></use></svg></div>
+              <blockquote data-quote aria-live="polite">«Мой пинг — 999. Моя тактика — просто бегать.»</blockquote>
+              <button class="button button-accent" type="button" data-quote-button>
+                ЕЩЁ ПРИКОЛ
+                <svg class="icon" aria-hidden="true"><use href="#icon-dice"></use></svg>
+              </button>
+            </article>
+
+            <article class="ping-machine">
+              <div class="card-topline"><span>ПИНГОМЕТР</span><svg class="icon" aria-hidden="true"><use href="#icon-wifi"></use></svg></div>
+              <label for="ping">Пинг в матче</label>
+              <output data-ping-output for="ping">999 MS</output>
+              <input type="range" id="ping" min="1" max="999" value="999" data-ping />
+              <p data-ping-verdict aria-live="polite">Пинг зашкаливает. Ты не лаг, ты тактически отсутствуешь.</p>
+              <div class="ping-scale"><span>ЛЕТАЕТ</span><span>АФК</span></div>
+            </article>
+          </div>
+
+          <div class="meme-notes" aria-label="Мемные заметки">
+            <span>Тактика: спрятаться за тимейта</span>
+            <span>Я не афк, я тактически отсутствую</span>
+            <span>Голосовой чат? Я для эмодзи</span>
           </div>
         </div>
       </section>
@@ -246,47 +365,41 @@
         <div class="container">
           <div class="section-heading split-heading">
             <div>
-              <p class="section-label">02 / ВОЗМОЖНОСТИ</p>
-              <h2>АРСЕНАЛ ДЛЯ<br /><span>ЛЮБОГО СТИЛЯ</span></h2>
+              <p class="section-label">04 / ФИЧИ</p>
+              <h2>ВСЁ ДЛЯ<br /><span>МОБИЛЬНОГО АПОКАЛИПСИСА</span></h2>
             </div>
-            <p class="section-aside">От первого контакта до финальной зачистки зоны. Всё нужно для мобильного поля боя — в одном интерфейсе.</p>
+            <p class="section-aside">Твой палец — главный геймпад. Остальное — уже детали.</p>
           </div>
 
           <div class="bento-grid">
             <article class="bento-card bento-large">
-              <div class="card-topline"><span>КЛАССЫ</span><svg class="icon" aria-hidden="true"><use href="#icon-crosshair"></use></svg></div>
-              <div class="class-visual" aria-hidden="true">
-                <span class="class-ghost">01</span>
-                <span class="class-ghost">02</span>
-                <span class="class-ghost">03</span>
-              </div>
-              <h3>Три роли. Твой стиль.</h3>
-              <p>Штурм, поддержка или разведка — выбирай роль и играй на своей укреплённой позиции.</p>
-            </article>
-            <article class="bento-card">
               <div class="card-topline"><span>ОТРЯД</span><svg class="icon" aria-hidden="true"><use href="#icon-users"></use></svg></div>
               <strong class="big-number">5×5</strong>
               <h3>Команда решает</h3>
-              <p>Голосовой чат, пинги и общая карта для координации без лишнего шума.</p>
+              <p>Пинги, роли и голосовой чат. Или эмодзи — как вам больше заходит.</p>
             </article>
             <article class="bento-card">
               <div class="card-topline"><span>КАРТА</span><svg class="icon" aria-hidden="true"><use href="#icon-map"></use></svg></div>
               <strong class="big-number">12</strong>
-              <h3>Уникальные локации</h3>
-              <p>Городские кварталы, промышленные зоны и открытые территории.</p>
+              <h3>Локаций</h3>
+              <p>Город, промышленная зона и открытые территории для манёвра.</p>
             </article>
-            <article class="bento-card bento-accent">
+            <article class="bento-card">
               <div class="card-topline"><span>ТЕМП</span><svg class="icon" aria-hidden="true"><use href="#icon-bolt"></use></svg></div>
               <strong class="big-number">60</strong>
               <span class="big-unit">FPS</span>
               <h3>Быстро на экране</h3>
-              <p>Плавный геймплей и понятное управление на сенсорном экране.</p>
+              <p>Плавный геймплей и понятное сенсорное управление.</p>
             </article>
             <article class="bento-card bento-wide">
-              <div class="card-topline"><span>ПЛАТФОРМЫ</span><svg class="icon" aria-hidden="true"><use href="#icon-android"></use></svg></div>
-              <h3>Android и iOS</h3>
+              <div class="card-topline"><span>ПЛАТФОРМЫ</span><svg class="icon" aria-hidden="true"><use href="#icon-gamepad"></use></svg></div>
+              <h3>Android + iOS</h3>
               <p>Один аккаунт, кроссплатформенные матчи и прогресс между устройствами.</p>
-              <div class="platform-line"><span>ANDROID</span><span class="platform-rule"></span><span>iOS</span></div>
+              <div class="platform-line">
+                <span><svg class="icon" aria-hidden="true"><use href="#icon-android"></use></svg> ANDROID</span>
+                <span class="platform-rule"></span>
+                <span><svg class="icon" aria-hidden="true"><use href="#icon-apple"></use></svg> iOS</span>
+              </div>
             </article>
           </div>
         </div>
@@ -296,9 +409,9 @@
         <div class="container">
           <div class="download-panel">
             <div class="download-copy">
-              <p class="section-label">03 / РАЗВЁРТЫВАНИЕ</p>
+              <p class="section-label">05 / СКАЧАТЬ</p>
               <h2>ГОТОВ К<br />ПЕРВОЙ МИССИИ?</h2>
-              <p>WARZONE появится в мобильных магазинах. Выбирай платформу и жди сигнал к развёртыванию.</p>
+              <p>WARZONE появится в мобильных магазинах. Пока кнопки показывают прикол — как и мотивация тиммейта.</p>
               <div class="store-actions">
                 <button class="store-button store-button-dark" type="button" data-store="Google Play">
                   <svg class="store-icon" aria-hidden="true"><use href="#icon-android"></use></svg>
@@ -313,11 +426,11 @@
             <div class="download-emblem" aria-hidden="true">
               <svg><use href="#icon-logo"></use></svg>
               <span>WZ</span>
-              <small>READY / SOON</small>
+              <small>FAN MADE / SOON</small>
             </div>
           </div>
           <p class="disclaimer">
-            FAN CONCEPT · Все события игры вымышлены. Сайт не пропагандирует реальное насилие или политические действия.
+            FAN CONCEPT · Все события игры вымышлены. Юмор только про геймплей. Сайт не пропагандирует реальное насилие или политические действия.
           </p>
         </div>
       </section>
@@ -330,8 +443,10 @@
           <span class="brand-name">WARZONE</span>
         </a>
         <nav aria-label="Навигация в подвале">
-          <a href="#game">Игра</a>
-          <a href="#features">Возможности</a>
+          <a href="#front">Фронт</a>
+          <a href="#tanks">Танки</a>
+          <a href="#funny">Приколы</a>
+          <a href="#features">Фичи</a>
           <a href="#download">Скачать</a>
         </nav>
         <p>© <span data-year>2025</span> WARZONE. FAN CONCEPT.</p>
