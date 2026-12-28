@@ -1,13 +1,13 @@
 :root {
-  --bg: #090a09;
-  --panel: #111411;
-  --panel-2: #171b17;
-  --text: #f5f2e9;
-  --muted: #a7aea6;
-  --acid: #c8ff00;
-  --orange: #ff5a1f;
-  --blue: #5b8cff;
-  --line: rgba(245, 242, 233, 0.18);
+  --bg: #080b10;
+  --panel: #0f141b;
+  --panel-2: #151c25;
+  --text: #eef2f6;
+  --muted: #9aa7b4;
+  --acid: #39d0ff;
+  --orange: #ffb020;
+  --blue: #8b5cff;
+  --line: rgba(238, 242, 246, 0.18);
   --display: "Unbounded", sans-serif;
   --mono: "IBM Plex Mono", monospace;
   --body: "Manrope", sans-serif;
@@ -37,8 +37,8 @@ body::before {
   z-index: -2;
   inset: 0;
   background-image:
-    linear-gradient(rgba(245, 242, 233, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(245, 242, 233, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(238, 242, 246, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(238, 242, 246, 0.04) 1px, transparent 1px);
   background-size: 72px 72px;
   content: "";
   pointer-events: none;
@@ -59,9 +59,9 @@ body::after {
 }
 
 body.meme-mode {
-  --acid: #ff5a1f;
-  --orange: #5b8cff;
-  --blue: #c8ff00;
+  --acid: #ffb020;
+  --orange: #8b5cff;
+  --blue: #39d0ff;
 }
 
 ::selection {
@@ -133,7 +133,7 @@ svg {
   z-index: 50;
   top: 0;
   border-bottom: 1px solid var(--line);
-  background: rgba(9, 10, 9, 0.92);
+  background: rgba(8, 11, 16, 0.92);
   backdrop-filter: blur(16px);
 }
 
@@ -280,7 +280,7 @@ svg {
   flex: none;
   border-radius: 50%;
   background: var(--acid);
-  box-shadow: 0 0 0 5px rgba(200, 255, 0, 0.14);
+  box-shadow: 0 0 0 5px rgba(57, 208, 255, 0.14);
   animation: pulse 2s infinite;
 }
 
@@ -475,7 +475,7 @@ svg {
 }
 
 .map-contours {
-  color: #536057;
+  color: #46566a;
 }
 
 .map-routes,
@@ -1191,7 +1191,7 @@ h2 span {
 
 @keyframes pulse {
   50% {
-    box-shadow: 0 0 0 9px rgba(200, 255, 0, 0);
+    box-shadow: 0 0 0 9px rgba(57, 208, 255, 0);
   }
 }
 
@@ -1424,6 +1424,108 @@ h2 span {
 
   .scroll-cue {
     display: none;
+  }
+}
+
+.map-tank {
+  color: var(--orange);
+}
+
+.map-tank.tank-ukraine {
+  color: var(--blue);
+}
+
+.tank-section {
+  border-block: 2px solid var(--text);
+}
+
+.tank-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.tank-card {
+  position: relative;
+  min-height: 430px;
+  padding: 32px;
+  overflow: hidden;
+  border: 2px solid var(--text);
+  background: var(--panel);
+  box-shadow: 10px 10px 0 var(--line);
+}
+
+.tank-card-russia {
+  border-top: 10px solid var(--orange);
+}
+
+.tank-card-ukraine {
+  border-top: 10px solid var(--blue);
+}
+
+.tank-illustration {
+  display: block;
+  width: min(100%, 360px);
+  height: auto;
+  margin: 48px auto 32px;
+}
+
+.tank-card-russia .tank-illustration,
+.tank-card-russia h3 {
+  color: var(--orange);
+}
+
+.tank-card-ukraine .tank-illustration,
+.tank-card-ukraine h3 {
+  color: var(--blue);
+}
+
+.tank-card h3 {
+  margin: 0 0 12px;
+  font-family: var(--display);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 900;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.tank-card p {
+  max-width: 480px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.tank-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tank-stats li {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 860px) {
+  .tank-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .tank-card {
+    min-height: 0;
+    padding: 24px;
+  }
+
+  .tank-illustration {
+    margin: 32px auto 24px;
   }
 }
 

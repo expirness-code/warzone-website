@@ -7,7 +7,7 @@
       name="description"
       content="WARZONE — брутальный фанатский лендинг мобильного шутера 5×5. Вымышленная кампания Россия vs Украина, мемы и пингометр."
     />
-    <meta name="theme-color" content="#090a09" />
+    <meta name="theme-color" content="#080b10" />
     <meta name="color-scheme" content="dark" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="WARZONE — Россия vs Украина" />
@@ -35,8 +35,8 @@
       <symbol id="icon-android" viewBox="0 0 24 24">
         <path d="M7 10h10v6a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-6Z" fill="currentColor" />
         <path d="m9 6-2-3m8 3 2-3M7 12H4v5h3m10-5h3v5h-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-        <circle cx="10" cy="8" r=".8" fill="#090a09" />
-        <circle cx="14" cy="8" r=".8" fill="#090a09" />
+        <circle cx="10" cy="8" r=".8" fill="#080b10" />
+        <circle cx="14" cy="8" r=".8" fill="#080b10" />
       </symbol>
       <symbol id="icon-apple" viewBox="0 0 24 24">
         <path
@@ -91,6 +91,14 @@
         <circle cx="16" cy="11" r="1" fill="currentColor" />
         <circle cx="18" cy="13" r="1" fill="currentColor" />
       </symbol>
+      <symbol id="icon-tank" viewBox="0 0 64 40">
+        <rect x="4" y="26" width="56" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="2.5" />
+        <circle cx="13" cy="31" r="2.5" fill="currentColor" />
+        <circle cx="25" cy="31" r="2.5" fill="currentColor" />
+        <circle cx="37" cy="31" r="2.5" fill="currentColor" />
+        <circle cx="49" cy="31" r="2.5" fill="currentColor" />
+        <path d="M12 26v-7h32l8 7M24 19v-7h16v7M40 12h20v5H40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" />
+      </symbol>
     </svg>
 
     <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -110,6 +118,7 @@
 
         <nav class="site-nav" id="site-nav" aria-label="Основная навигация" data-nav>
           <a href="#front">Фронт</a>
+          <a href="#tanks">Танки</a>
           <a href="#funny">Приколы</a>
           <a href="#features">Фичи</a>
           <a href="#download">Скачать</a>
@@ -193,6 +202,12 @@
                 <path d="M0-34 29-17v34L0 34-29 17v-34L0-34Z" fill="currentColor" />
                 <text text-anchor="middle" y="6">UA</text>
               </g>
+              <g class="map-tank tank-russia" transform="translate(70 500)">
+                <use href="#icon-tank" width="110" height="68" />
+              </g>
+              <g class="map-tank tank-ukraine" transform="translate(450 500)">
+                <use href="#icon-tank" width="110" height="68" />
+              </g>
               <g class="map-vs" transform="translate(320 360)">
                 <circle r="42" fill="currentColor" />
                 <text text-anchor="middle" y="10">VS</text>
@@ -275,10 +290,46 @@
         </div>
       </section>
 
+      <section class="section tank-section" id="tanks">
+        <div class="container">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="section-label">02 / БРОНЕТЕХНИКА</p>
+              <h2>ТАНКИ.<br /><span>ТОЛЬКО В ИГРЕ.</span></h2>
+            </div>
+            <p class="section-aside">Вымышленные боевые машины для фанатской кампании. Никаких реальных образцов, инструкций или военных советов.</p>
+          </div>
+
+          <div class="tank-grid">
+            <article class="tank-card tank-card-russia">
+              <div class="card-topline"><span>RF-70 // ГРАНИТ</span><svg class="icon" aria-hidden="true"><use href="#icon-tank"></use></svg></div>
+              <svg class="tank-illustration" aria-hidden="true"><use href="#icon-tank"></use></svg>
+              <h3>ГРАНИТ</h3>
+              <p>Вымышленный тяжёлый танк для обороны и контроля зон.</p>
+              <ul class="tank-stats" aria-label="Игровые характеристики">
+                <li>БРОНЯ 80</li>
+                <li>СКОРОСТЬ 40</li>
+              </ul>
+            </article>
+
+            <article class="tank-card tank-card-ukraine">
+              <div class="card-topline"><span>UA-70 // СКИФ</span><svg class="icon" aria-hidden="true"><use href="#icon-tank"></use></svg></div>
+              <svg class="tank-illustration" aria-hidden="true"><use href="#icon-tank"></use></svg>
+              <h3>СКИФ</h3>
+              <p>Вымышленный манёвренный танк для разведки и скоростного прессинга.</p>
+              <ul class="tank-stats" aria-label="Игровые характеристики">
+                <li>БРОНЯ 60</li>
+                <li>СКОРОСТЬ 70</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="section funny-section" id="funny">
         <div class="container">
           <div class="section-heading">
-            <p class="section-label">02 / ПРИКОЛУХИ</p>
+            <p class="section-label">03 / ПРИКОЛУХИ</p>
             <h2>ЮМОР ТОЛЬКО<br /><span>ПРО ГЕЙМПЛЕЙ</span></h2>
           </div>
 
@@ -314,7 +365,7 @@
         <div class="container">
           <div class="section-heading split-heading">
             <div>
-              <p class="section-label">03 / ФИЧИ</p>
+              <p class="section-label">04 / ФИЧИ</p>
               <h2>ВСЁ ДЛЯ<br /><span>МОБИЛЬНОГО АПОКАЛИПСИСА</span></h2>
             </div>
             <p class="section-aside">Твой палец — главный геймпад. Остальное — уже детали.</p>
@@ -358,7 +409,7 @@
         <div class="container">
           <div class="download-panel">
             <div class="download-copy">
-              <p class="section-label">04 / СКАЧАТЬ</p>
+              <p class="section-label">05 / СКАЧАТЬ</p>
               <h2>ГОТОВ К<br />ПЕРВОЙ МИССИИ?</h2>
               <p>WARZONE появится в мобильных магазинах. Пока кнопки показывают прикол — как и мотивация тиммейта.</p>
               <div class="store-actions">
@@ -393,6 +444,7 @@
         </a>
         <nav aria-label="Навигация в подвале">
           <a href="#front">Фронт</a>
+          <a href="#tanks">Танки</a>
           <a href="#funny">Приколы</a>
           <a href="#features">Фичи</a>
           <a href="#download">Скачать</a>
